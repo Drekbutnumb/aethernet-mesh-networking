@@ -4,5 +4,54 @@
   "claims": "The source and Gradle configuration were inspected. The project declares minimum Android API 28, compile SDK 36, target SDK 35, and JVM target 17. The checked-in tests inspected were starter examples. No build, physical mesh test, delivery-reliability measurement, or security audit was performed during the documentation review.",
   "limits": "This is a development project. Radio support and permission behavior vary by device and Android version. Cryptographic components exist, but some helper paths remain placeholders; end-to-end security is not claimed.",
   "implementation_included": false,
-  "repository_visibility_changed": false
+  "repository_visibility_changed": false,
+  "report": {
+    "title": "AetherNet+ — Decentralized Mesh Communication Platform",
+    "academic_year": "2025–2026",
+    "credited_team": [
+      "Ghazi Slema",
+      "Arij Ncibi",
+      "Eya Zerai"
+    ],
+    "embedded_media_count": 109,
+    "screenshots": [
+      {
+        "file": "assets/screenshots/discovery-controls.jpg",
+        "caption": "Discovery and transport controls",
+        "report_media": "word/media/image34.jpeg",
+        "sha256": "fc8b64d223fb296b902b1463b1cc6b1b2236a48c1e9d5f1a82305f53bcb65c86"
+      },
+      {
+        "file": "assets/screenshots/peer-scanning.jpg",
+        "caption": "Nearby scanning and connection requests",
+        "report_media": "word/media/image35.jpeg",
+        "sha256": "5c285437908a145c99912813a3807b3f1c24e06d8e68c4e2b55794b254b82ab7"
+      },
+      {
+        "file": "assets/screenshots/mesh-conversations.jpg",
+        "caption": "Mesh conversation list",
+        "report_media": "word/media/image51.jpeg",
+        "sha256": "06c99b43a31e4cb2b8e6feba18ee091c3ad2e6a0d3b81cfe1c80ae324b2b242b"
+      },
+      {
+        "file": "assets/screenshots/friends-management.jpg",
+        "caption": "Friend requests and contact management",
+        "report_media": "word/media/image62.jpeg",
+        "sha256": "374a172acae52bf9e6eb5ad44dbed401d8b8801693d60300ddb0d25d1e75ff7b"
+      },
+      {
+        "file": "assets/screenshots/routing-settings.jpg",
+        "caption": "Routing protocol selection",
+        "report_media": "word/media/image42.jpeg",
+        "sha256": "7055044a922f7b88baf3b9cf753c5bbf123b9e1dd01124c4474927a3326f3257"
+      },
+      {
+        "file": "assets/screenshots/adaptive-settings.jpg",
+        "caption": "Adaptive behavior configuration",
+        "report_media": "word/media/image100.jpeg",
+        "sha256": "d13969ba70d29b537e2528a749085ee6cba16db6c91b746e79b3b70d82d2ffb5"
+      }
+    ],
+    "review": "Historical interface evidence; no fresh build or runtime validation. Images copied unchanged."
+  }
 }

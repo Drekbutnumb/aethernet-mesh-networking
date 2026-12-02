@@ -8,7 +8,7 @@
 
 Kotlin 2.1 · Jetpack Compose · Hilt · Room · Coroutines/Flow · Retrofit · Nearby Connections
 
-[Overview](#overview) · [Engineering](#engineering-work) · [Architecture](#architecture) · [Validation](#validation)
+[Overview](#overview) · [Screenshots](#interface-gallery) · [Engineering](#engineering-work) · [Architecture](#architecture) · [Validation](#validation)
 
 </div>
 
@@ -19,6 +19,29 @@ Kotlin 2.1 · Jetpack Compose · Hilt · Room · Coroutines/Flow · Retrofit · 
 A native Android mesh-networking development project that brings together peer discovery, multiple local wireless transports, messaging, file-transfer components, routing logic, and cloud connectivity.
 
 This package presents the project without including its application source, credentials, private records, or executable build artifacts. Source access can be discussed separately with the project owner.
+
+## Interface gallery
+
+Six interface views extracted unchanged from the original **AetherNet+ project report**. The report describes an academic project organized across six sprints: authentication, mesh networking, messaging, social features, file transfer, and advanced settings.
+
+These are historical report screenshots. Displayed node counts, latency, bandwidth, security badges, and adaptive features describe the captured interface; they are not independently verified performance or security results. The corresponding app build was not reconstructed during this review.
+
+<table>
+<tr><th>Discovery controls</th><th>Nearby scanning</th><th>Conversations</th></tr>
+<tr>
+<td><img src="assets/screenshots/discovery-controls.jpg" alt="Discovery screen with radio controls and scan action" width="260"></td>
+<td><img src="assets/screenshots/peer-scanning.jpg" alt="Nearby-node scanning screen and incoming connection requests" width="260"></td>
+<td><img src="assets/screenshots/mesh-conversations.jpg" alt="Mesh conversation list from the project report" width="260"></td>
+</tr>
+<tr><th>Friends and requests</th><th>Routing configuration</th><th>Adaptive settings</th></tr>
+<tr>
+<td><img src="assets/screenshots/friends-management.jpg" alt="Friends screen with incoming and outgoing requests" width="260"></td>
+<td><img src="assets/screenshots/routing-settings.jpg" alt="Control center with routing protocol choices" width="260"></td>
+<td><img src="assets/screenshots/adaptive-settings.jpg" alt="Control center with adaptive behavior settings" width="260"></td>
+</tr>
+</table>
+
+[Image provenance and review notes](docs/screenshot-provenance.md)
 
 ## Engineering work
 
@@ -79,6 +102,12 @@ This is a development project. Radio support and permission behavior vary by dev
 - Peer discovery, transport abstractions, routing concepts, retries, and store-and-forward components.
 - REST/WebSocket clients and cloud/local synchronization design.
 - Device-capability and permission handling; security integration remains development work rather than an audited guarantee.
+
+## Project context and credits
+
+The original report, *AetherNet+ — Decentralized Mesh Communication Platform*, credits **Ghazi Slema, Arij Ncibi, and Eya Zerai**, ESPRIT School of Business, academic year **2025–2026**. This showcase presents a team project; individual implementation ownership is not assigned by this documentation review.
+
+The report includes requirements analysis, a product backlog, sprint planning, UML use-case/class/sequence diagrams, and interface captures. Its design claims are considered separately from the source-review findings and limitations above.
 
 ## Technical discussion
 
