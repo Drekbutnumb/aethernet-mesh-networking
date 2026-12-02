@@ -1,0 +1,8 @@
+{
+  "prepared": "2026-12-02",
+  "basis": "Local project files inspected in this session and preceding reviews",
+  "claims": "The source and Gradle configuration were inspected. The project declares minimum Android API 28, compile SDK 36, target SDK 35, and JVM target 17. The checked-in tests inspected were starter examples. No build, physical mesh test, delivery-reliability measurement, or security audit was performed during the documentation review.",
+  "limits": "This is a development project. Radio support and permission behavior vary by device and Android version. Cryptographic components exist, but some helper paths remain placeholders; end-to-end security is not claimed.",
+  "implementation_included": false,
+  "repository_visibility_changed": false
+}
